@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-Step Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Multi-Step Form</h1>
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+    <!-- Step 1 -->
+    <div class="step active">
+
+        <h2>Personal Information</h2>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Name">
+
+        <button id="next1">
+            Next
+        </button>
+
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step">
+
+        <h2>Contact Information</h2>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Email">
+
+        <br>
+
+        <button id="prev1">
+            Previous
+        </button>
+
+        <button id="next2">
+            Next
+        </button>
+
+    </div>
+
+    <!-- Step 3 -->
+    <div class="step">
+
+        <h2>Summary</h2>
+
+        <div id="summary"></div>
+
+        <button id="prev2">
+            Previous
+        </button>
+
+        <button id="submitBtn">
+            Submit
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
